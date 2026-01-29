@@ -33,7 +33,7 @@
   let buttonClass = $derived(twMerge(button(), open && !ctx.flush && (activeClass || ctx.activeClass || active()), !open && !ctx.flush && (inactiveClass || ctx.inactiveClass || inactive()), clsx(className)));
 </script>
 
-<h2 class={base()}>
+<div class={base()}>
   <button type="button" onclick={handleToggle} class={buttonClass} aria-expanded={open}>
     {#if header}
       {@render header()}
@@ -54,7 +54,7 @@
       {/if}
     {/if}
   </button>
-</h2>
+</div>
 {#if open}
   <div transition:transitionType={transitionParams as ParamsType}>
     <div class={content()}>
